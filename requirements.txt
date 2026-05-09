@@ -1,0 +1,25 @@
+streamlit==1.47.1
+
+# LangChain (keep minimal + stable)
+langchain==0.3.27
+langchain-community==0.3.27
+langchain-core==0.3.84
+
+# LLM integrations
+langchain-google-genai>=2.0.0,<3.0.0
+google-generativeai>=0.8.3
+langchain-huggingface>=0.1.0,<0.2.0
+
+# Embeddings & Vector DB
+faiss-cpu
+sentence-transformers
+torch
+
+# PDF Processing (use only one)
+PyMuPDF
+
+# Image support (optional)
+Pillow>=10.0.0
+
+# Utils
+python-dotenv
